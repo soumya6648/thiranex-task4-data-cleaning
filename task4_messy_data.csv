@@ -1,0 +1,309 @@
+Order_ID,Order_Date,Region,Category,Product,Quantity,Unit_Price,Sales,Profit
+ORD0001,2026-01-14,West,Furniture,Desk,2.0,682.2,1364.4,217.61
+ORD0002,2026-04-13,North,Furniture,Backpack,5.0,191.3,956.5,155.27
+ORD0003,2025-06-26,East,Furniture,Laptop,1.0,78.92,78.92,9.28
+ORD0004,2026-07-14,north,Electronics,Monitor,2.0,417.71,835.42,193.2
+ORD0005,2025-04-29,North,Electronics,Office Chair,2.0,202.17,404.34,58.34
+ORD0006,2026-06-23,North,Electronics,Keyboard,5.0,636.86,3184.3,629.85
+ORD0007,2025-01-19,East,Electronics,Desk,1.0,337.11,337.11,61.74
+ORD0008,2025-01-13,North,Accessories,Desk,2.0,418.18,836.36,213.68
+ORD0009,2025-02-17,South, electronics ,Backpack,3.0,124.3,372.9,38.93
+ORD0010,2026-04-18,North,Electronics,Monitor,5.0,521.61,2608.05,268.24
+ORD0011,2025-06-03,South,Electronics,Smartphone,3.0,187.33,561.99,78.71
+ORD0012,2025-09-27,East,Accessories,Desk,5.0,619.11,3095.55,514.61
+ORD0013,2025-10-09,,Furniture,Laptop,4.0,87.27,349.08,48.77
+ORD0014,2026-04-17,South,Electronics,Office Chair,4.0,878.91,3515.64,817.87
+ORD0015,2025-07-28,East,Furniture,Monitor,4.0,623.96,2495.84,322.1
+ORD0016,2025-01-05,East,Electronics,Monitor,1.0,184.01,184.01,17.84
+ORD0017,2025-08-19,North,Electronics,Headphones,3.0,37.33,111.99,18.23
+ORD0018,2025-06-22,west,Electronics,Office Chair,3.0,317.66,952.98,223.64
+ORD0019,2026-03-13,West,Accessories,Desk,2.0,158.71,317.42,79.39
+ORD0020,2026-03-25,East,Electronics,,1.0,216.11,216.11,48.99
+ORD0021,2025-02-24,East,Furniture,Smartphone,1.0,788.66,788.66,151.09
+ORD0022,2026-04-19,East,Accessories,Headphones,4.0,552.8,2211.2,497.16
+ORD0023,2025-02-12,South,Accessories,Office Chair,4.0,179.4,717.6,155.2
+ORD0024,2026-01-05,South,Furniture,Desk,2.0,512.08,1024.16,129.94
+ORD0025,2025-08-21,South,Electronics,Keyboard,4.0,248.81,995.24,189.25
+ORD0026,2025-06-29,North,Furniture,Desk,4.0,879.18,3516.72,823.34
+ORD0027,2025-10-16,West,Electronics,Office Chair,5.0,53.66,268.3,38.48
+ORD0028,2025-07-05,South,Furniture,Backpack,5.0,665.78,3328.9,701.71
+ORD0029,2026-04-19,South,Electronics,Monitor,5.0,701.37,3506.85,618.24
+ORD0030,2026-08-01,West,Furniture,Office Chair,1.0,83.77,83.77,15.13
+ORD0031,2026-05-03,East,Furniture,Office Chair,4.0,175.39,701.56,68.76
+ORD0032,2025-09-20,East, electronics ,Smartphone,2.0,361.27,722.54,154.08
+ORD0033,2025-10-28,North,Furniture,Monitor,3.0,784.64,2353.92,595.87
+ORD0034,2025-09-24,South,Accessories,Monitor,,494.87,1979.48,214.35
+ORD0035,2026-04-19,East,Furniture,Smartphone,4.0,598.39,2393.56,366.74
+ORD0036,2025-11-26,South,Accessories,Headphones,3.0,710.14,2130.42,191.17
+ORD0037,2025-10-07,North,Furniture,Headphones,5.0,749.61,3748.05,322.06
+ORD0038,2025-09-02,West,Accessories,Keyboard,1.0,441.75,441.75,122.78
+ORD0039,2025-08-12,South,Furniture,Laptop,1.0,470.19,470.19,84.02
+ORD0040,2025-11-26,East,Accessories,Smartphone,1.0,653.26,653.26,98.71
+ORD0041,2026-02-16,South,Furniture,Headphones,5.0,255.42,1277.1,172.38
+ORD0042,2025-09-16,East,Furniture,Desk,3.0,772.68,2318.04,639.78
+ORD0043,2026-04-27,West,Furniture,Smartphone,3.0,43.19,129.57,16.9
+ORD0044,2026-05-09,West,Accessories,Desk,4.0,196.3,785.2,176.78
+ORD0045,2025-09-14,north,Furniture,Backpack,3.0,725.17,2175.51,297.5
+ORD0046,2026-06-27,East,Electronics,Monitor,3.0,,968.19,91.1
+ORD0047,2025-04-14,West,Accessories,Laptop,1.0,156.1,156.1,33.82
+ORD0048,2026-07-11,East,Accessories,Smartphone,1.0,188.41,188.41,15.13
+ORD0049,2025-06-25,North,Electronics,Laptop,5.0,489.41,2447.05,526.48
+ORD0050,2025-12-03,North,Accessories,Keyboard,3.0,765.41,2296.23,298.68
+ORD0051,2025-06-19,North,Furniture,Backpack,1.0,86.82,86.82,19.9
+ORD0052,2025-09-21,North,Electronics,Desk,2.0,51.67,103.34,24.18
+ORD0053,2025-07-23,West,Furniture,Monitor,2.0,432.02,864.04,194.25
+ORD0054,2026-02-26,West,Accessories,Desk,2.0,861.66,1723.32,146.3
+ORD0055,2025-02-18,East,Electronics,Smartphone,2.0,269.13,538.26,118.82
+ORD0056,2026-05-16,East,Accessories,Desk,4.0,864.27,3457.08,961.17
+ORD0057,2026-06-24,,Furniture,Backpack,1.0,801.72,801.72,103.04
+ORD0058,2025-12-03,South,Electronics,Laptop,2.0,272.74,545.48,73.56
+ORD0059,2025-11-23,South,Furniture,Desk,3.0,739.83,2219.49,538.68
+ORD0060,2026-02-22,East,Furniture,Office Chair,3.0,625.13,1875.39,210.19
+ORD0061,2025-04-29,South,Accessories,Laptop,5.0,472.84,2364.2,501.49
+ORD0062,2026-03-24,North,Accessories,Headphones,5.0,395.05,1975.25,456.29
+ORD0063,2025-05-11,East,Electronics,Office Chair,2.0,738.56,1477.12,129.15
+ORD0064,2026-02-08,West,Accessories,Headphones,3.0,718.94,2156.82,411.42
+ORD0065,2025-07-02,North,Furniture,Headphones,1.0,687.32,687.32,134.15
+ORD0066,2026-03-22,North,Electronics,Backpack,4.0,898.47,3593.88,505.62
+ORD0067,2026-04-18,South,Accessories,Office Chair,1.0,443.7,443.7,113.26
+ORD0068,2025-05-05,West,Furniture,Office Chair,1.0,731.06,,82.28
+ORD0069,2026-01-04,East,Furniture,Monitor,4.0,779.67,3118.68,476.66
+ORD0070,2025-10-25,East,Accessories,Laptop,1.0,210.15,210.15,52.48
+ORD0071,2025-06-25,East,Electronics,Headphones,3.0,61.81,185.43,21.9
+ORD0072,2025-12-18,South, electronics ,Laptop,1.0,379.15,379.15,92.62
+ORD0073,2026-08-16,East,Accessories,Keyboard,4.0,774.64,3098.56,296.88
+ORD0074,2025-01-02,North,Electronics,Smartphone,4.0,277.97,1111.88,197.74
+ORD0075,2026-07-26,North,Electronics,Monitor,3.0,637.51,1912.53,181.82
+ORD0076,2026-05-27,West,Electronics,Smartphone,5.0,31.43,157.15,33.88
+ORD0077,2025-11-13,East,Accessories,Headphones,3.0,335.94,1007.82,239.98
+ORD0078,2025-12-31,North,Electronics,Desk,1.0,563.58,563.58,
+ORD0079,2025-08-09,South,Electronics,Monitor,1.0,138.54,138.54,38.27
+ORD0080,2025-03-19,North,Furniture,Smartphone,2.0,809.53,1619.06,347.13
+ORD0081,2025-12-08,East,Electronics,Smartphone,2.0,161.74,323.48,75.63
+ORD0082,2026-05-03,West,Furniture,Keyboard,2.0,821.07,1642.14,297.48
+ORD0083,2025-05-18,South,Furniture,Headphones,2.0,214.34,428.68,112.55
+ORD0084,2026-03-05,South,Furniture,Smartphone,3.0,894.99,2684.97,560.49
+ORD0085,2026-03-23,North,Furniture,Backpack,,554.16,554.16,142.26
+ORD0086,2026-03-29,South,Accessories,Laptop,4.0,98.8,395.2,50.23
+ORD0087,2025-07-22,South,Furniture,Monitor,2.0,82.12,164.24,29.46
+ORD0088,2025-08-23,North,Furniture,Keyboard,4.0,90.56,362.24,81.85
+ORD0089,2025-09-06,South,Electronics,Monitor,3.0,541.16,1623.48,195.7
+ORD0090,2026-05-25,West,Electronics,Headphones,5.0,733.38,3666.9,448.34
+ORD0091,2026-06-22,west,Electronics,Laptop,3.0,377.59,1132.77,312.2
+ORD0092,2025-09-05,South,Electronics,Office Chair,2.0,414.23,828.46,138.29
+ORD0093,2026-08-03,West,Electronics,Headphones,3.0,540.63,1621.89,188.73
+ORD0094,2025-12-07,North,Electronics,Keyboard,4.0,491.41,1965.64,287.56
+ORD0095,2025-08-18,West,Electronics,Backpack,3.0,627.05,1881.15,300.0
+ORD0096,2025-01-01,South,Electronics,Keyboard,3.0,437.81,1313.43,268.75
+ORD0097,2025-12-31,East,Furniture,Monitor,3.0,649.63,1948.89,515.68
+ORD0098,2026-01-20,North,Electronics,Backpack,2.0,897.65,1795.3,497.87
+ORD0099,2026-08-02,West,Electronics,Laptop,2.0,331.51,663.02,139.46
+ORD0100,2026-03-05,South,Electronics,Laptop,5.0,35.69,178.45,39.26
+ORD0101,2025-01-18,West,Electronics,Laptop,4.0,134.92,539.68,77.91
+ORD0102,2025-12-05,North,Electronics,Desk,3 ,509.32,509.32,128.06
+ORD0103,2026-03-20,East,Furniture,Smartphone,5.0,326.23,1631.15,201.54
+ORD0104,2025-10-24,North,Furniture,Keyboard,4.0,847.48,3389.92,343.32
+ORD0105,2025-09-14,West,Accessories,Smartphone,1.0,574.02,574.02,157.66
+ORD0106,2026-04-29,South,Furniture,Keyboard,4.0,480.31,1921.24,485.74
+ORD0107,2025-12-31,East,Furniture,Backpack,3.0,723.28,2169.84,305.36
+ORD0108,2026-02-11,West,Accessories,Laptop,5.0,251.27,1256.35,270.16
+ORD0109,2025-10-05,East,Electronics,Laptop,3.0,742.27,2226.81,386.14
+ORD0110,2025-06-16,North,Accessories,Office Chair,3.0,27.68,83.04,12.01
+ORD0111,2025-11-06,North,Accessories,Headphones,2.0,567.22,1134.44,155.82
+ORD0112,2026-07-27,North,Furniture,Headphones,2.0,842.91,1685.82,180.73
+ORD0113,2025-12-26,West,Accessories,Desk,4.0,450.00,2857.52,542.54
+ORD0114,2026-02-27,West,Electronics,Smartphone,5.0,771.93,3859.65,653.51
+ORD0115,2025-03-16,South,Accessories,Smartphone,5.0,372.34,1861.7,339.64
+ORD0116,2026-08-13,West,Furniture,Backpack,4.0,746.21,2984.84,367.35
+ORD0117,2025-05-27,North,Electronics,Keyboard,4.0,506.98,2027.92,542.92
+ORD0118,2026-08-03,East,Electronics,Headphones,3.0,566.22,1698.66,352.84
+ORD0119,2025-09-24,South,Accessories,Keyboard,2.0,76.55,153.1,39.79
+ORD0120,2026-07-03,North,Furniture,Headphones,4.0,201.36,805.44,82.04
+ORD0121,2026-06-17,South,ELECTRONICS,Headphones,2.0,507.09,,207.47
+ORD0122,2026-03-27,South,Furniture,Laptop,2.0,76.45,152.9,38.21
+ORD0123,2026-07-02,South,Accessories,Office Chair,5.0,673.77,3368.85,492.47
+ORD0124,2025-12-30,North,Furniture,Office Chair,3.0,760.05,2280.15,271.4
+ORD0125,2026-05-22,South,Electronics,Backpack,2.0,830.32,1660.64,220.87
+ORD0126,2025-04-13,North,Electronics,Smartphone,5.0,114.05,570.25,76.75
+ORD0127,2025-02-11,West,Electronics,Smartphone,5.0,847.26,4236.3,717.8
+ORD0128,2025-11-21,South,Accessories,Office Chair,2.0,84.17,168.34,24.44
+ORD0129,2026-04-29,North,Accessories,Laptop,3.0,439.8,1319.4,177.14
+ORD0130,2026-04-02,East,Accessories,Smartphone,3.0,760.22,2280.66,478.26
+ORD0131,2025-11-12,West,Furniture,Backpack,4.0,86.52,"1,250.50",31.36
+ORD0132,2025-11-07,South,Accessories,Keyboard,5.0,40.95,204.75,30.32
+ORD0133,2025-12-31,West,Furniture,Desk,3.0,46.83,140.49,30.62
+ORD0134,2026-06-03,East,Furniture,Smartphone,4.0,472.36,1889.44,217.61
+ORD0135,2026-05-18,East,Electronics,Keyboard,3.0,735.15,2205.45,273.89
+ORD0136,2025-03-07,South,Furniture,Desk,5.0,136.5,682.5,81.99
+ORD0137,2025-12-22,North,Furniture,Backpack,3.0,134.03,402.09,32.24
+ORD0138,2025-08-16,South,Electronics,Smartphone,2.0,522.48,1044.96,182.61
+ORD0139,2026-04-23,West,Furniture,Desk,3.0,230.01,690.03,60.58
+ORD0140,2025-10-30,West,Accessories,Laptop,5.0,663.94,3319.7,446.79
+ORD0141,2026-08-15,West,Furniture,Backpack,4.0,855.93,3423.72,955.08
+ORD0142,2025-09-16,West,Furniture,Smartphone,1.0,695.28,695.28,183.33
+ORD0143,2026-02-10,South,Electronics,Keyboard,1.0,792.53,792.53,97.49
+ORD0144,2025-03-06,South,Electronics,Laptop,3.0,479.64,1438.92,204.33
+ORD0145,2026-07-11,West,Electronics,Backpack,5.0,753.28,3766.4,650.61
+ORD0146,2025-04-02,east,Electronics,Smartphone,3.0,185.04,555.12,138.16
+ORD0147,2025-08-14,South,Accessories,Backpack,3.0,84.8,254.4,61.19
+ORD0148,2026-05-16,South,Accessories,Office Chair,4.0,598.96,2395.84,252.16
+ORD0149,2026-08-01,West,Furniture,Keyboard,3.0,70.46,211.38,22.17
+ORD0150,2025-10-17,North,Furniture,Backpack,5.0,805.92,4029.6,658.22
+ORD0151,2025-10-17,North,Furniture,Headphones,4.0,630.11,2520.44,640.24
+ORD0152,2025-01-30,East,Furniture,Laptop,4.0,858.18,3432.72,880.21
+ORD0153,2026-08-08,North,Furniture,Desk,4.0,299.65,1198.6,121.63
+ORD0154,2025-01-10,North,Furniture,Office Chair,4.0,450.39,1801.56,351.05
+ORD0155,2025-01-16,West,Accessories,Laptop,1.0,673.98,673.98,74.9
+ORD0156,2025-10-10,South,Furniture,Desk,3.0,237.43,712.29,154.73
+ORD0157,2025-01-03,East,Furniture,Smartphone,1.0,499.12,499.12,131.41
+ORD0158,2025-04-09,South,Furniture,Smartphone,3.0,602.03,1806.09,308.76
+ORD0159,2026-01-10,North,Electronics,Laptop,1.0,881.46,881.46,85.16
+ORD0160,2026-02-25,North,Electronics,Headphones,3.0,676.62,2029.86,397.55
+ORD0161,2025-06-28,West,Electronics,Smartphone,2.0,128.36,256.72,41.51
+ORD0162,2026-04-20,North,Furniture,Laptop,1.0,440.92,440.92,106.78
+ORD0163,2025-12-29,East,Accessories,Office Chair,1.0,540.17,540.17,79.98
+ORD0164,2025-05-17,South,Accessories,Smartphone,3.0,153.3,459.9,117.27
+ORD0165,2026-03-02,South,Accessories,Smartphone,1.0,402.97,402.97,54.3
+ORD0166,2025-12-20,West,Electronics,Office Chair,5.0,273.51,1367.55,152.49
+ORD0167,2026-04-30,East,Accessories,Laptop,4.0,128.97,515.88,72.89
+ORD0168,2025-04-03,East,Accessories,Keyboard,4.0,473.04,1892.16,164.59
+ORD0169,2025-05-18,South,Furniture,Office Chair,1.0,169.93,169.93,23.15
+ORD0170,2025-07-01,South,Electronics,Keyboard,4.0,541.72,2166.88,459.43
+ORD0171,2025-07-23,East,Furniture,Keyboard,4.0,173.48,693.92,75.26
+ORD0172,2026-06-15,North,Accessories,Keyboard,2.0,658.15,1316.3,134.62
+ORD0173,2026-03-14,North,Accessories,Desk,1.0,195.84,195.84,20.85
+ORD0174,2025-11-21,East,Furniture,Office Chair,3.0,809.25,2427.75,231.88
+ORD0175,2025-11-19,East,Furniture,Backpack,4.0,47.93,191.72,48.87
+ORD0176,2026-06-13,North,Furniture,Laptop,1.0,481.75,481.75,129.51
+ORD0177,2025-09-24,West,Electronics,Monitor,1.0,305.09,305.09,27.25
+ORD0178,2025-05-15,East,Furniture,Headphones,2.0,221.94,443.88,102.99
+ORD0179,2025-03-23,North,Electronics,Laptop,3.0,437.65,1312.95,298.6
+ORD0180,2025-07-17,West,Accessories,Smartphone,3.0,761.77,2285.31,638.47
+ORD0181,2026-01-26,West,Accessories,Smartphone,3.0,825.87,2477.61,370.59
+ORD0182,2025-10-09,South,Furniture,Laptop,2.0,290.34,580.68,79.61
+ORD0183,2025-09-09,South,Furniture,Backpack,1.0,159.96,159.96,27.29
+ORD0184,2025-10-14,South,Accessories,Laptop,1.0,655.12,655.12,164.64
+ORD0185,2026-08-06,East,Furniture,Monitor,1.0,534.25,534.25,120.59
+ORD0186,2026-08-19,North,Accessories,Office Chair,4.0,200.89,803.56,140.08
+ORD0187,2025-04-07,South,Furniture,Backpack,4.0,690.26,2761.04,355.93
+ORD0188,2025-03-10,North,Electronics,Headphones,3.0,479.06,1437.18,323.94
+ORD0189,2025-05-26,North,Electronics,Smartphone,1.0,596.72,596.72,149.72
+ORD0190,2026-05-24,South,Electronics,Smartphone,3.0,339.42,1018.26,162.91
+ORD0191,2025-10-02,East,Furniture,Backpack,5.0,409.21,2046.05,437.28
+ORD0192,2026-05-31,West,Furniture,Backpack,2.0,182.8,365.6,58.51
+ORD0193,2026-01-22,North,Furniture,Headphones,3.0,686.95,2060.85,362.09
+ORD0194,2025-11-27,North,Electronics,Headphones,3.0,162.38,487.14,90.11
+ORD0195,2025-06-18,South,Accessories,Keyboard,2.0,706.01,1412.02,332.03
+ORD0196,2025-07-25,East,Furniture,Monitor,3.0,723.26,2169.78,597.78
+ORD0197,2025-03-30,West,Accessories,Office Chair,3.0,678.28,2034.84,343.63
+ORD0198,2025-11-06,East,Furniture,Smartphone,3.0,41.99,125.97,18.7
+ORD0199,2025-06-17,East,Furniture,Headphones,4.0,263.99,1055.96,163.38
+ORD0200,2025-06-24,North,Furniture,Desk,3.0,434.8,1304.4,139.28
+ORD0201,2025-01-24,North,Electronics,Desk,1.0,546.1,546.1,76.12
+ORD0202,2026-04-23,North,Electronics,Smartphone,1.0,829.32,829.32,80.68
+ORD0203,2026-07-15,East,Furniture,Laptop,3.0,353.66,1060.98,175.68
+ORD0204,2025-10-25,South,Accessories,Office Chair,5.0,790.65,3953.25,448.58
+ORD0205,2025-11-17,North,Electronics,Monitor,1.0,168.0,168.0,25.08
+ORD0206,2026-07-07,East,Furniture,Smartphone,1.0,349.87,349.87,83.52
+ORD0207,2025-11-02,West,Accessories,Office Chair,4.0,70.75,283.0,36.56
+ORD0208,2026-01-07,South,Accessories,Smartphone,3.0,674.68,2024.04,409.62
+ORD0209,2025-09-13,West,Furniture,Smartphone,2.0,156.82,313.64,81.62
+ORD0210,2025-11-04,East,Electronics,Desk,2.0,249.89,499.78,96.65
+ORD0211,2025-11-08,East,Electronics,Headphones,4.0,703.33,2813.32,334.11
+ORD0212,2026-03-01,West,Furniture,Headphones,3.0,492.88,1478.64,220.25
+ORD0213,2025-12-27,North,Accessories,Keyboard,4.0,37.23,148.92,29.5
+ORD0214,2025-10-28,West,Electronics,Smartphone,2.0,26.96,53.92,9.78
+ORD0215,2025-02-15,West,Accessories,Smartphone,3.0,471.83,1415.49,155.31
+ORD0216,2026-06-24,West,Accessories,Keyboard,5.0,291.84,1459.2,247.13
+ORD0217,2026-06-15,East,Electronics,Desk,2.0,182.77,365.54,68.95
+ORD0218,2025-04-21,West,Furniture,Laptop,2.0,561.89,1123.78,149.99
+ORD0219,2025-06-25,West,Electronics,Office Chair,1.0,224.88,224.88,45.54
+ORD0220,2026-08-05,West,Accessories,Desk,4.0,543.18,2172.72,204.31
+ORD0221,2025-07-11,West,Furniture,Headphones,1.0,356.86,356.86,52.57
+ORD0222,2026-04-30,West,Electronics,Desk,2.0,188.4,376.8,90.75
+ORD0223,2026-04-15,South,Electronics,Backpack,4.0,145.84,583.36,76.92
+ORD0224,2026-05-29,East,Furniture,Headphones,1.0,232.25,232.25,46.69
+ORD0225,2025-01-10,South,Electronics,Monitor,5.0,51.1,255.5,41.39
+ORD0226,2025-10-16,West,Electronics,Office Chair,3.0,294.61,883.83,126.65
+ORD0227,2025-12-04,West,Electronics,Keyboard,2.0,814.21,1628.42,428.64
+ORD0228,2026-05-15,West,Furniture,Laptop,3.0,752.44,2257.32,335.56
+ORD0229,2025-05-15,East,Accessories,Headphones,4.0,350.5,1402.0,178.52
+ORD0230,2025-07-03,South,Furniture,Backpack,3.0,528.85,1586.55,415.45
+ORD0231,2025-04-18,North,Electronics,Keyboard,5.0,521.44,2607.2,597.54
+ORD0232,2026-03-31,East,Furniture,Smartphone,5.0,750.15,3750.75,811.51
+ORD0233,2026-08-20,East,Accessories,Keyboard,2.0,231.75,463.5,41.67
+ORD0234,2025-03-25,East,Electronics,Smartphone,4.0,284.34,1137.36,120.83
+ORD0235,2025-05-20,East,Electronics,Office Chair,2.0,289.06,578.12,120.06
+ORD0236,2025-07-03,West,Electronics,Headphones,5.0,60.76,303.8,37.03
+ORD0237,2026-06-15,North,Accessories,Office Chair,2.0,300.35,600.7,75.16
+ORD0238,2025-09-24,South,Electronics,Keyboard,2.0,793.17,1586.34,374.1
+ORD0239,2025-06-18,East,Furniture,Backpack,4.0,822.99,3291.96,451.61
+ORD0240,2025-07-12,West,Accessories,Monitor,4.0,120.93,483.72,45.62
+ORD0241,2025-12-24,West,Furniture,Headphones,1.0,425.8,425.8,37.17
+ORD0242,2025-08-20,West,Furniture,Keyboard,3.0,358.68,1076.04,181.46
+ORD0243,2025-03-25,West,Electronics,Office Chair,2.0,453.19,906.38,184.38
+ORD0244,2026-05-05,West,Electronics,Backpack,4.0,510.38,2041.52,518.09
+ORD0245,2025-09-10,East,Electronics,Backpack,3.0,42.73,128.19,13.1
+ORD0246,2025-06-03,North,Accessories,Backpack,5.0,761.96,3809.8,454.64
+ORD0247,2026-03-11,East,Electronics,Desk,5.0,876.96,4384.8,815.4
+ORD0248,2026-03-21,East,Electronics,Office Chair,4.0,596.73,2386.92,364.77
+ORD0249,2025-04-03,North,Accessories,Backpack,4.0,602.9,2411.6,425.67
+ORD0250,2025-02-14,West,Furniture,Keyboard,5.0,486.98,2434.9,644.82
+ORD0251,2025-01-28,East,Furniture,Office Chair,1.0,317.49,317.49,60.0
+ORD0252,2026-04-03,West,Accessories,Desk,4.0,155.36,621.44,101.31
+ORD0253,2026-01-09,North,Furniture,Smartphone,4.0,536.06,2144.24,595.86
+ORD0254,2026-04-18,West,Accessories,Headphones,1.0,64.32,64.32,5.98
+ORD0255,2026-01-09,South,Furniture,Monitor,5.0,746.44,3732.2,994.34
+ORD0256,2025-08-28,East,Accessories,Backpack,4.0,393.3,1573.2,283.7
+ORD0257,2025-12-18,East,Accessories,Smartphone,2.0,387.91,775.82,140.23
+ORD0258,2026-03-08,East,Furniture,Desk,3.0,311.27,933.81,246.89
+ORD0259,2025-08-27,West,Electronics,Monitor,3.0,873.18,2619.54,475.35
+ORD0260,2026-07-01,North,Accessories,Laptop,5.0,178.05,890.25,149.28
+ORD0261,2026-06-22,East,Electronics,Laptop,5.0,157.39,786.95,105.84
+ORD0262,2026-04-24,West,Electronics,Office Chair,5.0,169.84,849.2,179.83
+ORD0263,2026-08-16,North,Furniture,Backpack,4.0,601.21,2404.84,466.37
+ORD0264,2025-08-22,South,Accessories,Headphones,1.0,892.91,892.91,109.71
+ORD0265,2025-03-10,South,Electronics,Monitor,5.0,231.04,1155.2,256.32
+ORD0266,2025-10-17,East,Accessories,Monitor,1.0,817.42,817.42,170.69
+ORD0267,2026-03-22,West,Accessories,Desk,1.0,268.79,268.79,42.86
+ORD0268,2026-04-11,West,Accessories,Office Chair,1.0,591.91,591.91,47.87
+ORD0269,2025-08-20,West,Furniture,Laptop,5.0,60.44,302.2,51.17
+ORD0270,2025-06-24,South,Electronics,Monitor,3.0,458.7,1376.1,111.76
+ORD0271,2025-09-23,East,Furniture,Keyboard,2.0,597.75,1195.5,113.57
+ORD0272,2026-04-25,North,Electronics,Office Chair,1.0,494.28,494.28,82.11
+ORD0273,2025-02-06,South,Accessories,Desk,3.0,233.11,699.33,67.4
+ORD0274,2025-07-15,North,Furniture,Monitor,4.0,749.93,2999.72,405.36
+ORD0275,2025-05-18,North,Furniture,Backpack,5.0,873.87,4369.35,922.36
+ORD0276,2026-04-27,West,Furniture,Smartphone,3.0,426.8,1280.4,181.46
+ORD0277,2025-10-08,West,Accessories,Backpack,4.0,581.43,2325.72,650.11
+ORD0278,2025-02-21,East,Furniture,Keyboard,5.0,716.61,3583.05,943.28
+ORD0279,2025-06-06,North,Accessories,Monitor,5.0,236.3,1181.5,232.83
+ORD0280,2025-01-27,North,Accessories,Office Chair,2.0,781.39,1562.78,427.25
+ORD0281,2025-10-11,North,Accessories,Desk,5.0,270.18,1350.9,342.59
+ORD0282,2026-08-19,East,Furniture,Headphones,3.0,703.85,2111.55,303.6
+ORD0283,2025-12-05,North,Accessories,Backpack,5.0,123.09,615.45,141.5
+ORD0284,2026-06-04,South,Electronics,Smartphone,1.0,277.34,277.34,29.78
+ORD0285,2026-03-20,West,Electronics,Headphones,1.0,491.92,491.92,106.7
+ORD0286,2026-06-12,West,Furniture,Headphones,5.0,484.31,2421.55,431.56
+ORD0287,2025-07-05,West,Accessories,Headphones,4.0,769.13,3076.52,256.47
+ORD0288,2026-07-22,South,Electronics,Headphones,1.0,896.61,896.61,120.9
+ORD0289,2025-05-23,East,Furniture,Laptop,5.0,118.81,594.05,161.03
+ORD0290,2025-09-19,North,Electronics,Backpack,1.0,262.46,262.46,37.58
+ORD0291,2026-02-11,West,Furniture,Office Chair,4.0,337.9,1351.6,157.18
+ORD0292,2025-06-21,North,Electronics,Keyboard,2.0,444.05,888.1,104.36
+ORD0293,2025-06-07,East,Accessories,Smartphone,1.0,457.17,457.17,80.39
+ORD0294,2025-03-19,East,Accessories,Backpack,5.0,774.17,3870.85,962.02
+ORD0295,2025-01-03,West,Accessories,Smartphone,5.0,699.24,3496.2,809.72
+ORD0296,2025-10-27,South,Accessories,Desk,1.0,41.5,41.5,6.95
+ORD0297,2026-08-13,North,Electronics,Office Chair,1.0,423.14,423.14,51.52
+ORD0298,2025-05-12,West,Furniture,Office Chair,4.0,565.81,2263.24,201.91
+ORD0299,2025-09-20,East,Electronics,Backpack,1.0,427.85,427.85,73.82
+ORD0300,2026-07-13,South,Furniture,Monitor,4.0,139.31,557.24,135.38
+ORD0006,2026-06-23,North,Electronics,Keyboard,5.0,636.86,3184.3,629.85
+ORD0026,2025-06-29,North,Furniture,Desk,4.0,879.18,3516.72,823.34
+ORD0061,2025-04-29,South,Accessories,Laptop,5.0,472.84,2364.2,501.49
+ORD0101,2025-01-18,West,Electronics,Laptop,4.0,134.92,539.68,77.91
+ORD0151,2025-10-17,North,Furniture,Headphones,4.0,630.11,2520.44,640.24
+ORD0181,2026-01-26,West,Accessories,Smartphone,3.0,825.87,2477.61,370.59
+ORD0221,2025-07-11,West,Furniture,Headphones,1.0,356.86,356.86,52.57
+ORD0261,2026-06-22,East,Electronics,Laptop,5.0,157.39,786.95,105.84
